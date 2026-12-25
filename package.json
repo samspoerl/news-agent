@@ -37,7 +37,7 @@
     "vitest": "^4.1.11"
   },
   "dependencies": {
-    "ai": "^7.1.16",
+    "ai": "^7.1.17",
     "google-auth-library": "^10.9.1",
     "marked": "^18.4.2",
     "prisma": "^7.10.1",
